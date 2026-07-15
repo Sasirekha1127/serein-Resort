@@ -1,0 +1,7 @@
+[
+  { "id": "u-01", "name": "Ananya Rao", "email": "ananya.rao@example.com", "joined": "2025-01-14", "bookings": 4, "status": "Active", "avatar": "https://i.pravatar.cc/100?img=47" },
+  { "id": "u-02", "name": "Rohan Mehta", "email": "rohan.mehta@example.com", "joined": "2025-03-02", "bookings": 2, "status": "Active", "avatar": "https://i.pravatar.cc/100?img=12" },
+  { "id": "u-03", "name": "Priya Nair", "email": "priya.nair@example.com", "joined": "2024-11-21", "bookings": 6, "status": "Active", "avatar": "https://i.pravatar.cc/100?img=32" },
+  { "id": "u-04", "name": "Vikram Singh", "email": "vikram.singh@example.com", "joined": "2025-05-09", "bookings": 1, "status": "Blocked", "avatar": "https://i.pravatar.cc/100?img=15" },
+  { "id": "u-05", "name": "Sneha Iyer", "email": "sneha.iyer@example.com", "joined": "2025-06-18", "bookings": 3, "status": "Active", "avatar": "https://i.pravatar.cc/100?img=45" }
+]

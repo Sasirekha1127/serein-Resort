@@ -1,0 +1,6 @@
+[
+  { "id": "rv-1", "name": "Ananya Rao", "avatar": "https://i.pravatar.cc/100?img=47", "rating": 5, "text": "Serein redefined what a weekend away means to us. The staff remembered our names by the second morning, and the Ivory Garden Suite was pure calm.", "location": "Mumbai, India" },
+  { "id": "rv-2", "name": "James Whitfield", "avatar": "https://i.pravatar.cc/100?img=8", "rating": 5, "text": "The Gold Horizon Penthouse is worth every rupee. Watching the sunrise from that plunge pool is a memory I'll keep for years.", "location": "London, UK" },
+  { "id": "rv-3", "name": "Priya Nair", "avatar": "https://i.pravatar.cc/100?img=32", "rating": 4, "text": "Quiet, elegant, and thoughtfully designed. The courtyard fountain outside our window made every evening feel like a retreat.", "location": "Bengaluru, India" },
+  { "id": "rv-4", "name": "Marco Bellini", "avatar": "https://i.pravatar.cc/100?img=51", "rating": 5, "text": "Booking was effortless and the room matched the photos exactly — a rare thing these days. Already planning our return.", "location": "Milan, Italy" }
+]

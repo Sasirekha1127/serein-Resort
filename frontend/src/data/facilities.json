@@ -1,0 +1,8 @@
+[
+  { "id": "f-1", "name": "Infinity Pool", "icon": "Waves", "description": "A cliff-edge infinity pool overlooking the bay, open from sunrise to midnight." },
+  { "id": "f-2", "name": "Serein Spa", "icon": "Flower2", "description": "Full-service spa with signature clay treatments and private steam suites." },
+  { "id": "f-3", "name": "Fine Dining", "icon": "UtensilsCrossed", "description": "Farm-to-table dining led by our resident chef, with a seasonal tasting menu." },
+  { "id": "f-4", "name": "Fitness Studio", "icon": "Dumbbell", "description": "24-hour studio with ocean views, weights, and guided morning sessions." },
+  { "id": "f-5", "name": "Concierge", "icon": "BellRing", "description": "Round-the-clock concierge for reservations, excursions, and local guidance." },
+  { "id": "f-6", "name": "Private Beach", "icon": "Palmtree", "description": "A quiet stretch of private shoreline reserved exclusively for guests." }
+]
